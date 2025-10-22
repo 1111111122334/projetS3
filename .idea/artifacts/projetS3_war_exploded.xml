@@ -1,0 +1,34 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="projetS3:war exploded">
+    <output-path>$PROJECT_DIR$/classes/artifacts/projetS3_war_exploded</output-path>
+    <root id="root">
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/login.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/index.jsp" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/webapp/css" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/webapp/META-INF" />
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/webapp/resources" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/adminDashboard.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/choisirTechnicien.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/evaluation.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/home.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/intervention-form.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/interventions.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/interventionsEV.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/interventionStdnt.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/reclamations.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/reclamation-form.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/reclamationsRespo.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/studentDashboard.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/technicianDashboard.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/technicien-form.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/technicienInterventions.jsp" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/webapp/techniciens.jsp" />
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="projetS3" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="projetS3/web/Web" />
+    </root>
+  </artifact>
+</component>
