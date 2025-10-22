@@ -5,7 +5,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 // Cloner le repo
-                git branch: 'main', url: 'https://github.com/1111111122334/projetS3.git'
+                git branch: 'master', url: 'https://github.com/1111111122334/projetS3.git'
             }
         }
 
